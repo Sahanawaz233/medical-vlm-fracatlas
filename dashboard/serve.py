@@ -57,6 +57,22 @@ def scan_project_status():
     else:
         s["training"] = "pending"
 
+    # Visual Fracture Classifier (DenseNet-121 + Grad-CAM)
+    if exists("models/fracture_classifier.pt"):
+        s["classifier"] = "complete"
+    elif exists("src/train_classifier.py"):
+        s["classifier"] = "in_progress"
+    else:
+        s["classifier"] = "pending"
+
+    # Orthopedic Book-RAG Index
+    if exists("data/processed/book_index.json"):
+        s["book_rag"] = "complete"
+    elif exists("src/build_book_kb.py"):
+        s["book_rag"] = "in_progress"
+    else:
+        s["book_rag"] = "pending"
+
     # Diagnostic Core (Requires trained model weights to be complete)
     if has_weights and exists("src/inference.py"):
         s["core"] = "complete"

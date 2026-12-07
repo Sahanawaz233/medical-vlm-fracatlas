@@ -656,7 +656,7 @@
             purpose: 'Ground-truth training data source. Contains body region labels, fracture counts, scan views, and hardware indicators for each image.',
             files: ['data/raw/FracAtlas/FracAtlas/dataset.csv', 'data/raw/FracAtlas/FracAtlas/images/'],
             deps: [],
-            connects: ['data_prep']
+            connects: ['data_prep', 'classifier']
         },
 
         // Layer 2: Y = 400px
@@ -679,6 +679,14 @@
 
         // Layer 3: Y = 620px
         {
+            id: 'classifier', label: 'Fracture Classifier', abbrev: 'FC', x: 18, y: 620, layer: 'Visual Detection',
+            description: 'DenseNet-121 binary fracture detector trained on FracAtlas (1,148 train / 164 val / 126 held-out test images, 71.43% test accuracy) with Grad-CAM spatial attention localization.',
+            purpose: 'Provides calibrated fracture vs. normal classification and pixel-level Grad-CAM bounding boxes directly on the radiograph viewport.',
+            files: ['src/train_classifier.py', 'models/fracture_classifier.pt'],
+            deps: ['FracAtlas Dataset'],
+            connects: ['core']
+        },
+        {
             id: 'training', label: 'VLM Fine-Tuning', abbrev: 'FT', x: 50, y: 620, layer: 'Model Training',
             description: 'QLoRA 4-bit PEFT fine-tuning. On local 6GB RTX 3050 laptops, trains Qwen2-VL-2B locally (~3.8 GB VRAM). Alternatively runs Qwen2-VL-7B on free Google Colab (16GB T4 GPU).',
             purpose: 'Specializes the VLM for orthopedic radiographs to detect cortical fractures, identify hardware, and generate structured diagnostic findings.',
@@ -690,20 +698,28 @@
         // Layer 4: Y = 840px
         {
             id: 'core', label: 'Diagnostic Core', abbrev: 'DC', x: 50, y: 840, layer: 'Inference Core',
-            description: 'The central inference engine that loads the fine-tuned adapter weights, processes new X-ray images, and generates medical diagnoses.',
+            description: 'Dual-stage inference engine pairing DenseNet-121 + Grad-CAM localization with Qwen2-VL-2B-Instruct, per-image caching, and clinical safety guardrails.',
             purpose: 'Central hub that routes X-ray inputs to the appropriate output module — conversational VQA chat, structured report generation, or evaluation.',
             files: ['src/inference.py'],
-            deps: ['VLM Fine-Tuning'],
+            deps: ['Fracture Classifier', 'VLM Fine-Tuning'],
             connects: ['vqa', 'reports']
+        },
+        {
+            id: 'book_rag', label: 'Orthopedic Book-RAG', abbrev: 'BR', x: 82, y: 840, layer: 'Knowledge RAG',
+            description: 'BM25 retrieval index (184 passages) built from 18 open-access OpenStax Anatomy & Physiology 2e and orthopedic trauma references plus plain-English medical terminology entries.',
+            purpose: 'Grounds Med-VQA answers in verified textbook references with source citations and simple-language explanations of medical terms.',
+            files: ['src/build_book_kb.py', 'src/orthopedic_kb.json', 'data/books/open_access/', 'data/processed/book_index.json'],
+            deps: [],
+            connects: ['vqa']
         },
 
         // Layer 5: Y = 1060px
         {
             id: 'vqa', label: 'Med-VQA Chat', abbrev: 'VC', x: 25, y: 1060, layer: 'System Outputs',
-            description: 'Interactive conversational interface where users upload an X-ray and ask questions like "Where is the fracture?" or "Is there hardware present?"',
-            purpose: 'Makes the AI accessible to non-technical users by enabling natural language interaction with medical images, like chatting with a radiologist.',
-            files: ['src/app.py'],
-            deps: ['Diagnostic Core'],
+            description: 'Anchored multi-turn chat assistant with fast Book-RAG routing, plain-English medical term explanations, quick demo chips, and textbook source citations.',
+            purpose: 'Makes the AI accessible to both clinicians and non-technical users by explaining X-ray findings and orthopedic terms clearly.',
+            files: ['src/app.py', 'src/inference.py', 'src/orthopedic_kb.json'],
+            deps: ['Diagnostic Core', 'Orthopedic Book-RAG'],
             connects: ['webui']
         },
         {
