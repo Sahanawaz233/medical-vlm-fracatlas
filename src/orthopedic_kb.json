@@ -1,0 +1,110 @@
+[
+  {
+    "id": "recovery_timeline",
+    "keywords": ["recover", "recovery", "heal", "healing", "long", "weeks", "months", "time", "duration", "better", "union", "callus"],
+    "title": "Fracture Healing & Soft-Tissue Recovery Timelines",
+    "content": "For confirmed uncomplicated extremity fractures, initial bone union (callus formation—new bridging bone seen on follow-up X-rays) typically takes 4 to 8 weeks in adults and 3 to 6 weeks in children, with progressive return to full strength and sports taking 8 to 12+ weeks after immobilization ends. Displaced, intra-articular (joint-involving), or surgically fixed fractures can require 3 to 6 months. If the radiograph is negative for fracture, soft-tissue sprains (ligament stretch) or contusions (bone bruising) generally improve in 1 to 3 weeks."
+  },
+  {
+    "id": "treatment_cast_surgery",
+    "keywords": ["cast", "splint", "surgery", "operation", "treat", "treatment", "fix", "cure", "medicine", "doctor", "next", "step", "do", "reduction"],
+    "title": "Immobilization, Closed Reduction, and Surgical Fixation",
+    "content": "Non-displaced (well-aligned) fractures are typically treated with a splint or cast (immobilization) and repeat X-rays in 1 to 2 weeks to confirm alignment stays stable. Displaced (shifted), angulated (bent), or intra-articular (joint-surface) fractures may require closed reduction (manual realignment under anesthesia) or ORIF (Open Reduction and Internal Fixation—surgical alignment using plates, screws, or K-wires)."
+  },
+  {
+    "id": "severity_danger",
+    "keywords": ["serious", "severe", "dangerous", "emergency", "worry", "bad", "critical", "hospital", "urgent", "neurovascular"],
+    "title": "Clinical Urgency and Neurovascular Red Flags",
+    "content": "An acute fracture requires timely orthopedic assessment and immobilization. Seek emergency care immediately for neurovascular compromise (nerve or blood-vessel injury)—signs include numbness, tingling, pale or cold fingers/toes, severe escalating pain, visible deformity, or an open wound over the bone (open/compound fracture)."
+  },
+  {
+    "id": "movement_activity",
+    "keywords": ["move", "walk", "lift", "exercise", "sports", "work", "use", "typing", "write", "drive", "weight"],
+    "title": "Weight-Bearing, Movement, and Rehabilitation",
+    "content": "Avoid bearing weight, lifting, or forceful joint motion on a suspected acute fracture until cleared by an orthopedic clinician, because early stress can cause secondary displacement (bone shifting out of alignment). Guided range-of-motion physiotherapy usually begins once radiographic union (bone bridging) is confirmed."
+  },
+  {
+    "id": "pain_swelling_care",
+    "keywords": ["pain", "swelling", "swollen", "ice", "bruise", "hurt", "hurts", "ache", "care", "home", "edema"],
+    "title": "Edema Control and Symptom Support",
+    "content": "Standard early edema (swelling) management includes limb elevation above heart level, intermittent wrapped cold therapy (15 to 20 minutes), keeping the limb supported in a splint/sling, and monitoring capillary refill and sensation in the fingers or toes."
+  },
+  {
+    "id": "terminology_directional",
+    "keywords": ["distal", "proximal", "medial", "lateral", "anterior", "posterior", "ap", "anteroposterior", "projection", "view", "mean", "meaning", "explain", "term"],
+    "title": "Radiology Directional & Projection Terms",
+    "content": "Distal means the end of a bone farthest from the trunk/center of the body (for the forearm, the wrist end); Proximal means the end closest to the trunk (for the forearm, the elbow end). Medial means toward the midline (pinky-finger side in anatomical position), while Lateral means away from the midline (thumb side). AP (anteroposterior) and Lateral projections are standard two-angle X-ray views taken at 90 degrees to evaluate alignment in 3D."
+  },
+  {
+    "id": "terminology_fracture_types",
+    "keywords": ["cortical", "disruption", "displaced", "non-displaced", "closed", "open", "comminuted", "oblique", "transverse", "hairline", "occult", "alignment", "angulation", "mean", "meaning", "explain"],
+    "title": "Fracture & Cortical Terminology Explained",
+    "content": "Cortical disruption (cortex = the dense outer shell of bone) means a visible break in the bone's outer rim. Non-displaced means the broken bone ends remain aligned in normal position; Displaced means the fragments have shifted apart. Angulation refers to bending at the break; Comminuted means the bone broke into three or more fragments; Intra-articular means the crack extends into a joint surface. Note that Closed vs. Open fracture (whether skin is broken) requires physical inspection, not X-ray alone."
+  },
+  {
+    "id": "terminology_anatomy_bones",
+    "keywords": ["radius", "ulna", "humerus", "olecranon", "carpal", "scaphoid", "lunate", "metacarpal", "phalanx", "phalanges", "effusion", "trabeculation", "mean", "meaning", "explain", "bone", "bones"],
+    "title": "Upper & Lower Extremity Bone Anatomy Terms",
+    "content": "The Radius (thumb-side forearm bone) and Ulna (pinky-side forearm bone) run from the elbow to the wrist; the Humerus is the upper-arm bone from shoulder to elbow; the Olecranon is the bony tip of the ulna at the elbow. Carpal bones (including the Scaphoid, Lunate, Triquetrum) are the 8 small wrist bones; Metacarpals are the palm bones; Phalanges are the finger/toe bones. Joint effusion means fluid swelling inside a joint capsule."
+  },
+  {
+    "id": "pediatric_epiphysis",
+    "keywords": ["child", "pediatric", "kid", "growth", "epiphysis", "epiphyses", "physis", "plate", "growing", "young", "salter", "buckle", "greenstick"],
+    "title": "Pediatric Epiphyses (Growth Plates) & Children's Fractures",
+    "content": "Epiphyses (epiphyseal growth plates / physis) are normal cartilage zones near the ends of growing bones in children that look like dark lines on X-ray and should not be mistaken for fractures. Children commonly sustain buckle (torus) fractures (a mild compression bulge of soft bone) or greenstick fractures (an incomplete bend-and-crack), which typically heal quickly in 3 to 5 weeks. Fractures crossing a growth plate (Salter-Harris injuries) require pediatric orthopedic follow-up."
+  },
+  {
+    "id": "wrist_distal_radius",
+    "keywords": ["wrist", "radius", "ulna", "forearm", "scaphoid", "carpal", "colles", "distal"],
+    "title": "Distal Forearm, Wrist, and Scaphoid Guidance",
+    "content": "Distal radius and ulna fractures (breaks near the wrist end of the forearm bones) commonly follow a FOOSH injury (Fall On an Outstretched Hand). Scaphoid fractures (the small thumb-side wrist bone) can be occult (hidden) on day-1 X-rays; persistent anatomical snuffbox tenderness typically warrants temporary thumb-spica splinting and repeat X-ray in 10 to 14 days or MRI."
+  },
+  {
+    "id": "elbow_humerus",
+    "keywords": ["elbow", "humerus", "olecranon", "shoulder", "arm", "supracondylar", "fat", "pad"],
+    "title": "Elbow and Humerus Radiographs",
+    "content": "Elbow X-rays inspect the distal humerus, radial head, and olecranon (elbow point of the ulna). An elevated posterior fat-pad sign (joint effusion displacing soft tissue behind the elbow) can indicate an occult (hidden) elbow fracture even when the cortical break is subtle."
+  },
+  {
+    "id": "hand_fingers",
+    "keywords": ["hand", "finger", "fingers", "thumb", "metacarpal", "phalanx", "phalanges", "knuckle", "boxer"],
+    "title": "Hand, Metacarpal, and Phalangeal Fractures",
+    "content": "Metacarpal (palm) and phalangeal (finger) fractures are checked for angulation, shortening, and rotational malalignment (scissoring of fingers when making a fist). Stable fractures often heal in 3 to 6 weeks with buddy taping or splinting, while rotational deformity requires orthopedic hand review."
+  },
+  {
+    "id": "lower_limb_ankle_knee",
+    "keywords": ["leg", "ankle", "foot", "knee", "tibia", "fibula", "femur", "toe", "metatarsal", "calcaneus", "malleolus"],
+    "title": "Lower Extremity (Knee, Tibia/Fibula, Ankle, Foot)",
+    "content": "Lower extremity fractures (tibia/shinbone, fibula/outer leg bone, ankle malleoli, metatarsals/foot bones) usually require protected non-weight-bearing immobilization until radiographic callus (healing bone) bridges the fracture, often 6 to 10 weeks before gradual weight-bearing."
+  },
+  {
+    "id": "hardware_implants",
+    "keywords": ["hardware", "screw", "screws", "plate", "plates", "pin", "pins", "rod", "implant", "metal", "wire", "orif", "radiopaque"],
+    "title": "Orthopedic Fixation Hardware (ORIF)",
+    "content": "Internal fixation hardware (metallic plates, cortical screws, intramedullary rods, or Kirschner wires) appears brightly radiopaque (solid white) on X-rays. Radiologists verify intact hardware alignment with no screw loosening, migration, or hardware fracture."
+  },
+  {
+    "id": "cast_care_daily_life",
+    "keywords": ["shower", "bath", "water", "wet", "sleep", "itch", "itchy", "smell", "tight", "loose", "skin"],
+    "title": "Daily Cast / Splint Care & Practical Questions",
+    "content": "Keep plaster or fiberglass casts completely dry during bathing using a waterproof cover (moisture can cause skin maceration/infection). Never insert objects inside a cast to scratch itching. Elevate the limb on pillows while sleeping during the first few days to reduce throbbing and edema (swelling), and seek urgent review if the cast feels painfully tight or fingers/toes tingle."
+  },
+  {
+    "id": "nutrition_bone_healing",
+    "keywords": ["food", "eat", "diet", "vitamin", "calcium", "milk", "protein", "smoke", "smoking", "drink", "supplement", "strengthen"],
+    "title": "Nutrition & Factors Affecting Bone Healing (Osteogenesis)",
+    "content": "Bone remodeling and osteogenesis (new bone formation) rely on adequate dietary protein, calcium, and vitamin D, along with good blood supply. Smoking/nicotine significantly slows bone union and increases nonunion risk (failure of bone ends to knit together), so avoiding tobacco during fracture healing is strongly recommended."
+  },
+  {
+    "id": "xray_safety_repeat",
+    "keywords": ["radiation", "safe", "safety", "repeat", "another", "mri", "ct", "scan", "why"],
+    "title": "X-Ray Radiation Safety & Follow-Up Imaging",
+    "content": "Extremity radiographs use very low ionizing radiation (typically comparable to a few days of natural background radiation). Orthopedic doctors often order repeat X-rays at 1–2 weeks to verify alignment has not shifted and at 4–6 weeks to confirm bony callus formation; CT or MRI is reserved for complex intra-articular (joint) or occult (hidden) injuries."
+  },
+  {
+    "id": "normal_but_pain",
+    "keywords": ["normal", "negative", "ok", "fine", "clear", "intact", "nothing"],
+    "title": "Negative Radiograph Interpretation (Intact Cortex)",
+    "content": "A negative radiograph means the osseous cortex (outer bone shell) is smooth and continuous with preserved joint alignment. However, soft-tissue injuries (ligament sprains, tendon tears, bone contusions) or very early hairline (nondisplaced) fractures may not appear on initial plain films—clinical re-evaluation is recommended if focal pain persists past 7 to 10 days."
+  }
+]

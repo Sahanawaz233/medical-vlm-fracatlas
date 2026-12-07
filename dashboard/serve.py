@@ -150,17 +150,31 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser(description="Project Brain Dashboard Server")
+    parser.add_argument("--port", type=int, default=int(os.environ.get("PORT", PORT)), help=f"Port (default: {PORT})")
+    args = parser.parse_args()
+
+    port = args.port
+
     update_status_file()
 
     scanner = threading.Thread(target=background_scanner, daemon=True)
     scanner.start()
 
     os.chdir(DASHBOARD_DIR)
-    server = http.server.HTTPServer(("", PORT), QuietHandler)
+    
+    # Try binding to requested port, with automatic fallback if occupied
+    try:
+        server = http.server.HTTPServer(("", port), QuietHandler)
+    except OSError as e:
+        print(f"[Warning] Could not bind to port {port} ({e}). Trying fallback port 8081...")
+        port = 8081
+        server = http.server.HTTPServer(("", port), QuietHandler)
 
     print(f"\n{'='*50}")
-    print(f"  🧠 Project Brain Dashboard")
-    print(f"  URL: http://localhost:{PORT}")
+    print(f"  [Dashboard] Project Brain Dashboard")
+    print(f"  URL: http://localhost:{port}")
     print(f"  Project: {PROJECT_DIR}")
     print(f"  Auto-refresh: every 10 seconds")
     print(f"{'='*50}\n")
